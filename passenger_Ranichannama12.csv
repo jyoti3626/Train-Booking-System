@@ -1,0 +1,9 @@
+name,age,phone_number,From,To,Train,Train_number,disptched_time,reaching_time,date,seat_number
+jyoti,21,8088673626,belagavi,banglore,Rani Channama 12,176422,8.00AM,9.30PM,23-03-25,H7
+abhishek,22,9019934089,belagavi,banglore,Rani Channama 12,176422,8.00AM,9.30PM,24-03-25,G5
+jyoti,21,8088673626,belagavi,banglore,Rani Channama 12,176422,8.00AM,9.30PM,24-03-25,J7
+jyoti,21,8088673626,belagavi,banglore,Rani Channama 12,176422,8.00AM,9.30PM,25-03-25,J7
+jyoti,21,6576879843,belagavi,banglore,Rani Channama 12,176422,8.00AM,9.30PM,25-03-25,F7
+A5,22,2345678654,belagavi,banglore,Rani Channama 12,176422,8.00AM,9.30PM,04-04-25,A5
+jyo,34,77777777777,belagavi,banglore,Rani Channama 12,176422,8.00AM,9.30PM,04-04-25,B5
+krishna,56,2345678912,belagavi,banglore,Rani Channama 12,176422,8.00AM,9.30PM,07-04-25,C6
